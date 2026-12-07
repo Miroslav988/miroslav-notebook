@@ -176,9 +176,9 @@
   .item.dragging { cursor: grabbing; filter: drop-shadow(0 16px 14px rgba(30,20,5,.4)); z-index: 26; }
   .sheet.drawing .item { pointer-events: none; }
   .item svg { display: block; }
-  .item.pencil { right: 5%; top: 2570px; }
+  .item.pencil { right: 5%; top: 2687px; }
   .item.paperclip { right: -18px; top: -26px; }
-  .item.ruler { left: 58%; top: 3230px; }
+  .item.ruler { left: 58%; top: 3953px; }
   .item.eraser { right: 10%; bottom: 250px; }
 
 /* ---------- pocket terminal device ---------- */
@@ -263,7 +263,7 @@
     .tag.big .top { font-size: 46px; padding: 16px 12px 12px; }
     .intro, .intro .big-line { font-size: 23px; }
     .card { transform: none; } .stamp { right: 8px; top: -18px; }
-    .item.ruler, .item.paperclip, .item.eraser, .doodle, .stain { display: none; } .item.pencil { top: 790px; right: -4px; }
+    .item.ruler, .item.paperclip, .item.eraser, .doodle, .stain { display: none; } .item.pencil { top: 895px; right: -4px; }
     .device { transform: none; padding: 12px; } .device .keys { grid-template-columns: repeat(4, 1fr); }
     .device .keys.game { grid-template-columns: 1fr 1fr auto 1fr 1fr; gap: 8px; max-width: none; }
     .device .keys.game .quit { width: 72px; height: 40px; font-size: 13px; } .device .lcd, .device input { font-size: 20px; } .device .lcd { height: 240px; }

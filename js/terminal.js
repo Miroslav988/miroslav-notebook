@@ -9,7 +9,7 @@ const SHIPPING_SINCE = new Date('2022-03-01T00:00:00Z');
 const RESPONSES = {
   help: [
     'commands: stack, experience, projects, numbers, contact',
-    '          path, origin, renairo, flame, desk, story, wiki',
+    '          path, origin, renairo, investgrad, flame, desk, story, wiki',
     '          decisions, uptime, fortune, whoami, ls, cat <file>, now, clear',
     '          lisp  (a small Lisp with turtle graphics, written for this page)',
     '(one more is not listed)',
@@ -29,6 +29,7 @@ const RESPONSES = {
     '4+ years total. Details taped in above.',
   ],
   projects: [
+    'Investgrad     a portfolio as a 3D city. Grand Prix, T-Invest hackathon',
     'Flame          relationship-management app, AI voice input, encryption',
     'Rental tool    payments, meters, reports for landlords (in use)',
     'Knowledge wiki RAG over internal data + external news',
@@ -43,6 +44,7 @@ const RESPONSES = {
     'parsers and scrapers written ........... 70+',
     'largest single commit ......... 11k lines',
     'attack held without downtime ..... ~1000 rps',
+    'grand prix, T-Invest hackathon .......... 1',
     'sites broken into, responsibly disclosed  7',
     'bench press ......................... 125kg',
   ],
@@ -50,14 +52,14 @@ const RESPONSES = {
     'mail   mirokbaka@gmail.com',
     'github github.com/Miroslav988',
     'li     linkedin.com/in/miroslav-bakaev-2569103ab',
-    'base   Amsterdam, NL · visa sponsorship needed',
+    'base   Thailand · visa sponsorship needed',
   ],
   path: [
     'Novosibirsk  economics at NSU, unfinished. a restaurant job.',
     '             then: someone who built websites, and I asked to try.',
     'remote       Practicum + freeCodeCamp -> first web job (2022)',
-    'Bangkok      own flat, too quiet. co-founded a B2B SaaS from there',
-    'Amsterdam    2026. here now. next: a team stronger than mine',
+    'Thailand     own flat in Bangkok, too quiet. co-founded a B2B SaaS',
+    '             from here. here now. next: a team stronger than mine',
   ],
   origin: [
     'I was packing delivery orders in a restaurant. decided something',
@@ -69,6 +71,13 @@ const RESPONSES = {
     'started at a conference: I sat in a corner with a laptop, working.',
     'someone asked what I was building. year one was not about code,',
     'it was about finding out what to build. many theories, one worked.',
+  ],
+  investgrad: [
+    'your stock portfolio as a city: shares are buildings, sectors are',
+    'districts, the Moscow Exchange index is the weather. crashes leave',
+    'ruins. a time machine replays the real market since 2020.',
+    'team of three, three weeks. I led all the development and owned the',
+    'ideas. Grand Prix, T-Invest hackathon 2026.',
   ],
   flame: [
     'built for me, used by me. not released: it holds personal data',
@@ -127,7 +136,7 @@ const RESPONSES = {
   weekend: ['mostly: work. otherwise: active rest. bench press 125kg.'],
   whoami: [
     'miroslav bakaev',
-    'full-stack engineer · ex co-founder · amsterdam',
+    'full-stack engineer · ex co-founder · thailand',
     'uid=4+years gid=react,node,python groups=rag,llm,aws',
   ],
   ls: ['cv.txt  stack.txt  wiki.md  flame/  rental/  notebook.html  .secrets (permission denied)'],
